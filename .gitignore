@@ -1,0 +1,21 @@
+# Python backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/battery_history.db
+battery-report.xml
+battery-report.html
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
